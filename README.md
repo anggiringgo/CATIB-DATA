@@ -12,4 +12,4 @@
 
 <img width="855" height="211" alt="image" src="https://github.com/user-attachments/assets/5f034d0e-f820-4120-87cf-e8126c489d07" />
 
-
+GR is complete for 35 containers from December 18–19, but the 5 attached containers have not been posted yet due to incomplete Lot ID quantities.
